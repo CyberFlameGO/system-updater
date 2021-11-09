@@ -1,0 +1,21 @@
+[package]
+name = "pop-system-updater-gtk"
+version = "0.1.0"
+edition = "2021"
+license = "LGPL-3.0"
+
+[dependencies]
+cascade = "1.0.0"
+futures = "0.3.17"
+glib = "0.14.8"
+gtk = "0.14.3"
+pop-system-updater = { path = "../" }
+postage = "0.4.1"
+chrono = { version = "0.4", features = ["serde"] }
+zbus = { git = "https://gitlab.freedesktop.org/dbus/zbus/" }
+gio = "0.14.8"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+smol = "1.2.5"
+
+[features]

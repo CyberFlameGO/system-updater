@@ -1,0 +1,36 @@
+[package]
+name = "pop-system-updater"
+version = "0.1.0"
+authors = ["Michael Aaron Murphy <mmstick@pm.me>"]
+edition = "2021"
+license = "LGPL-3.0"
+
+[workspace]
+members = ["gtk"]
+
+[dependencies]
+apt-cmd = "0.2"
+anyhow = "1.0"
+futures = "0.3"
+libc = "0.2"
+postage = "0.4"
+chrono = { version = "0.4", features = ["serde"] }
+serde = { version = "1.0", features = ["derive"] }
+clokwerk = { git = "https://github.com/mmstick/clokwerk", branch = "serde" }
+static-rc = "0.5"
+isahc = "1.5"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+zbus = { git = "https://gitlab.freedesktop.org/dbus/zbus/" }
+zvariant = { git = "https://gitlab.freedesktop.org/dbus/zbus/" }
+async-process = "1.2.0"
+async-io = "1.6.0"
+as-result = "0.2"
+async-fs = "1.5"
+ron = "0.7"
+better-panic = "0.2"
+bytesize = "1.1.0"
+users = "0.11.0"
+whitespace-conf = "1.0.0"
+
+[features]
